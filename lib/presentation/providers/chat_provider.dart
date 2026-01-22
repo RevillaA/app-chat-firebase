@@ -1,0 +1,13 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../data/services/firebase_service.dart';
+import '../../domain/models/mensaje.dart';
+
+final firebaseServiceProvider = Provider<FirebaseService>((ref) {
+  return FirebaseService();
+});
+
+// Provider de mensajes en tiempo real
+final mensajeProvider = StreamProvider<List<Mensaje>>((ref) {
+  final service = ref.read(firebaseServiceProvider);
+  return service.recibirMensajes();
+});

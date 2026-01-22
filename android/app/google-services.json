@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1057324624015",
+    "project_id": "appchat-c65ea",
+    "storage_bucket": "appchat-c65ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1057324624015:android:043c8bf222ee7b609ea8fa",
+        "android_client_info": {
+          "package_name": "com.example.appChat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_JGipKj_pKql4iLUPkqriCUYtHtKNN-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1057324624015:android:964226f34d2b97c79ea8fa",
+        "android_client_info": {
+          "package_name": "com.example.pry_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_JGipKj_pKql4iLUPkqriCUYtHtKNN-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
